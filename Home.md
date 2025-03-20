@@ -16,4 +16,4 @@ Notes:
 
 ## Error Scenario:
 
-Screenshot 2025-03-19 at 3.14.17 PM
+<img width="187" alt="Screenshot 2025-03-19 at 3 14 17 PM" src="https://github.com/user-attachments/assets/9e81fbc0-28bf-41a7-b99f-bfe5854187c2" />
